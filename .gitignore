@@ -1,0 +1,19 @@
+# AI Clinic Platform Root Gitignore
+
+# Backend / Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.db
+.env
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Frontend (Node) is usually handled in frontend/.gitignore, but just in case:
+node_modules/
+.next/
+out/
+build/
+.DS_Store
